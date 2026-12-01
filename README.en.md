@@ -1,6 +1,6 @@
 # imobia — real estate on autopilot
 
-[![imobia](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![imobia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ imobia is the plan for an in-house customer service system for a real estate age
 
 ## 📖 Project page
 
-Landing page with the plan: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Landing page with the plan: **https://linnoff88-dev.github.io/arckhe-imobia/guia/en/**
 
 ## Documents (in Portuguese)
 

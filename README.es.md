@@ -1,6 +1,6 @@
 # imobia — inmobiliaria en automático
 
-[![imobia](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![imobia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ imobia es el plan de un sistema propio de atención para una inmobiliaria de ven
 
 ## 📖 Página del proyecto
 
-Landing con el plan: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Landing con el plan: **https://linnoff88-dev.github.io/arckhe-imobia/guia/es/**
 
 ## Documentos (en portugués)
 
