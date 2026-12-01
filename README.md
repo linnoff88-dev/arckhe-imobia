@@ -1,6 +1,6 @@
 # imobia — imobiliária no automático
 
-[![imobia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobia/guia/)
+[![imobia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -33,4 +33,4 @@ Cliente (WhatsApp) → Evolution API → App imobia (IA + match + agenda) → Po
 Como a equipe usa o Telegram: **A)** um tópico por cliente num grupo (recomendado), **B)** privado por corretor, **C)** misto.
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-imobia)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-imobia/guia/index.html)
