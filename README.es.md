@@ -33,4 +33,4 @@ Cliente (WhatsApp) → Evolution API → App imobia (IA + match + agenda) → Po
 Cómo usa el equipo Telegram: **A)** un tema por cliente en un grupo (recomendado), **B)** privado por corredor, **C)** mixto.
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
