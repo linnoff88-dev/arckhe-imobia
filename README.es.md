@@ -1,6 +1,6 @@
 # imobia — inmobiliaria en automático
 
-[![imobia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imobia/guia/es/)
+[![imobia](https://linnoff88-dev.github.io/arckhe-imobia/guia/)](https://linnoff88-dev.github.io/arckhe-imobia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
